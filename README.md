@@ -13,6 +13,7 @@ A gesture-controlled Bluetooth keyboard built with an **ESP32** and an **APDS996
 
 ## Hardware
 <img width="975" height="503" alt="image" src="https://github.com/user-attachments/assets/b580bc74-77f6-400a-9ba3-6d6bd6d7dc0a" />
+<img width="767" height="466" alt="image" src="https://github.com/user-attachments/assets/fec4ebee-14fb-45c4-acf4-b63172400c2f" />
 
 ## Software / Libraries
  

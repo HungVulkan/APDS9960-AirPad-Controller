@@ -12,6 +12,7 @@ A gesture-controlled Bluetooth keyboard built with an **ESP32** and an **APDS996
 4. In the main loop, each detected gesture (`UP`, `DOWN`, `LEFT`, `RIGHT`) is mapped to a corresponding arrow-key press/release sent via `BleKeyboard`, mimicking a real keyboard input on the connected phone or PC.
 
 ## Hardware
+<img width="975" height="503" alt="image" src="https://github.com/user-attachments/assets/b580bc74-77f6-400a-9ba3-6d6bd6d7dc0a" />
 
 ## Software / Libraries
  
